@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Base Deep Midnight Navy Canvas -->
+    <path
+        android:fillColor="#090D16"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle Diagonal Ambient Glow -->
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#1A2536" />
+                <item android:offset="0.5" android:color="#0D131F" />
+                <item android:offset="1.0" android:color="#06090E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Central Fintech Radial Glow Ring -->
+    <path
+        android:pathData="M54,16 A38,38 0 1,1 53.99,16">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="20"
+                android:startY="20"
+                android:endX="88"
+                android:endY="88"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2610B981" />
+                <item android:offset="0.5" android:color="#1506B6D4" />
+                <item android:offset="1.0" android:color="#05000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Micro Geometric Grid / Accent Marks -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.12"
+        android:pathData="M24,54 L84,54 M54,24 L54,84" />
+
+</vector>

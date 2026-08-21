@@ -1,0 +1,8 @@
+{
+  "name": "TrackFlow",
+  "description": "Smart AI Expense Tracker with Auto SMS Sync, Receipt OCR, and Split Bills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
